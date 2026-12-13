@@ -4,6 +4,11 @@
 Writes one home recipe line (chicken soup, one doable trick) to
 /output/entry.txt, falling back to ./output/entry.txt when /output
 is not writable (local runs). Deterministic: same bytes every run.
+
+Revision note: the trick is timed on purpose — eight minutes of
+sweating celery and carrot in butter before any water builds the
+sweet, golden base that makes the broth taste like home instead
+of boiled vegetables, and it is doable on any weeknight.
 """
 
 import os
