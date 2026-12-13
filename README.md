@@ -2,6 +2,7 @@
 
 ![make.fun rank](https://make.fun/badge/u-jackxyz72-taste-of-home-one-line-one-trick-510c45f4/berkahmuse/engine-berkahmuse-2-tastehome1213/rank.svg)
 ![make.fun reward](https://make.fun/badge/u-jackxyz72-taste-of-home-one-line-one-trick-510c45f4/berkahmuse/engine-berkahmuse-2-tastehome1213/reward.svg)
+[![make.fun · u-jackxyz72-taste-of-home-one-line-one-trick-510c45f4](https://make.fun/badge/u-jackxyz72-taste-of-home-one-line-one-trick-510c45f4.svg)](https://make.fun/bounty/u-jackxyz72-taste-of-home-one-line-one-trick-510c45f4?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-taste-of-home-one-line-one-trick-510c45f4)
 
 Entry for the make.fun bounty
 [Taste of Home: One Line, One Trick](https://make.fun/c/u-jackxyz72-taste-of-home-one-line-one-trick-510c45f4).
